@@ -1,4 +1,4 @@
-# Laravel 10 透過朋友推薦計劃註冊
+# Laravel 12 透過朋友推薦計劃註冊
 
 引入 questocat 的 laravel-referral 套件來透過朋友推薦計劃註冊，朋友成功通過推薦朋友計劃註冊成為會員，哈佛商業評論指出，被推薦者相對來說忠誠度高出 18 %，消費者生命週期高出 16 %，花費金額多出 13.2 %。
 
@@ -35,11 +35,11 @@ $ npm run build
 ----
 
 ## 畫面截圖
-![](https://i.imgur.com/p0sCNbk.png)
+![](https://i.imgur.com/j30hRPw.png)
 > 取得推薦專屬註冊網址
 
-![](https://i.imgur.com/VbyS6sk.png)
+![](https://i.imgur.com/T3B9hIS.png)
 > 被推薦人使用推薦註冊網址
 
-![](https://i.imgur.com/I8zuzzZ.png)
+![](https://i.imgur.com/P1x7q3X.png)
 > 可以判定該被推薦人註冊來自哪位推薦人
